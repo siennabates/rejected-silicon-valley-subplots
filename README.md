@@ -3,3 +3,5 @@
 - Gilfoyle walking in on Dinesh doing a viral Tiktok dance
 - Jared pulls up in a cyber truck
 - Russ's crypto exchange collapses
+- Hooli promotes Big Head to a nine-figure salary as an "AI researcher"
+- Richard accidentally hires someone from DPRK
