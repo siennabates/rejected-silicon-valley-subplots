@@ -6,3 +6,4 @@
 - Hooli promotes Big Head to a nine-figure salary as an "AI researcher"
 - Richard accidentally hires someone from DPRK
 - Laurie encourages Monica to find a partner who is "post quantum ready"
+- "The Carver" uses an AI interview-cheating tool and gets hired by Hooli
