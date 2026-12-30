@@ -5,3 +5,4 @@
 - Russ's crypto exchange collapses
 - Hooli promotes Big Head to a nine-figure salary as an "AI researcher"
 - Richard accidentally hires someone from DPRK
+- Laurie encourages Monica to find a partner who is "post quantum ready"
